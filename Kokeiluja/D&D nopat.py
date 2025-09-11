@@ -8,4 +8,4 @@ times = int(input("How many dices do you want to be thrown?\n"))
 # get the random number from the die
 sides = random.randint(1,dice)
 
-# how to count the times dices have being rolled
+# how to count the times dices have being rolleddd
